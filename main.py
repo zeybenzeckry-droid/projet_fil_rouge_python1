@@ -69,3 +69,12 @@ while choix != 7 :
     print("7. Quitter")
     print("====================== \n")
     choix = int(input("Votre choix : \n"))
+
+etudiant = {
+    "matricule" : "ETU001",
+    "nom" : "DIOP",
+    "prenom" : "Ali",
+    "age" : 20,
+    "filiere" : "GELO"
+}
+
