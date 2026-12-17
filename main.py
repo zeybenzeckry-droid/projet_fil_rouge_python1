@@ -1,15 +1,35 @@
-note_python = float(input("Saisir la note en Python : \n"))
-note_maths = float(input("Saisir la note en Mathématiques : \n"))
-note_anglais = float(input("Saisir la note en Anglais : \n"))
+etudiant = {
+    "matricule": "ETU001",
+    "nom": "DIOP",
+    "prenom": "Ali"}
 
-if 0 <= note_python <= 20 and 0 <= note_maths <= 20 and 0 <= note_anglais <= 20:
-    notes = {
-        "Python": note_python,
-        "Mathématiques": note_maths,
-        "Anglais": note_anglais
-    }
+notes = {
+    "Python": 15,
+    "Mathématiques": 12,
+    "Anglais": 16
+}
+
+matricule = input("Entrez le matricule de l'étudiant : \n")
+
+if matricule == etudiant["matricule"]:
     moyenne = (notes["Python"] + notes["Mathématiques"] + notes["Anglais"]) / 3
-    print("\nNotes :", notes)
-    print("\nMoyenne :", round(moyenne, 2))
+    if moyenne >= 10:
+        decision = "ADMIS"
+    else:
+        decision = "AJOURNÉ"
+
+    print("\n==================================")
+    print("BULLETIN DE NOTES")
+    print("==================================")
+    print("Matricule:", etudiant["matricule"])
+    print("Nom :", etudiant["nom"])
+    print("Prénom:", etudiant["prenom"])
+    print("Matières | Notes")
+    print("Python |", notes["Python"])
+    print("Mathématiques |", notes["Mathématiques"])
+    print("Anglais |", notes["Anglais"])
+    print("Moyenne générale |", round(moyenne, 2))
+    print("Décision:", decision)
+    print("==================================\n")
 else:
-    print("Erreur : chaque note doit être comprise entre 0 et 20.")
+    print("\nAucun étudiant trouvé avec ce matricule.\n")
