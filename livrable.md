@@ -86,3 +86,42 @@
 ### Message de commit associé
 
 - `Partie 4 : Tuples`
+
+## Partie 5 – Listes 
+
+### Ce qui a été fait
+
+- Stockage des étudiants sous forme de dictionnaires (`matricule`, `nom`, `prenom`, `age`, `filiere`) dans la liste `Etudiants`.
+- Saisie contrôlée avec vérification de l'âge ($\ge$ 16 ans) et de l'unicité du matricule, avec affichage d'un résumé après chaque ajout valide.
+- Affichage de la liste complète et du nombre total d'étudiants (`len(Etudiants)`).
+- Recherche d'un étudiant par matricule et accès direct à un élément par son indice (avec contrôle des bornes).
+- Vérification d'appartenance (`in`) à partir d'une nouvelle saisie.
+- Tri personnalisé par `nom` ou par `age` à l'aide de boucles `while` imbriquées et d'une variable d'échange `x`.
+
+### Captures d'écran d'exécution
+
+- **Saisie et validation** (ajout valide + cas refusé) :
+![alt text](<Partie 5 - 1.png>)   
+![alt text](<Partie 5 - 2.png>) 
+
+- **Affichage, recherche et indice** :
+![alt text](<Partie 5 - 3.png>)
+
+- **Vérification d'appartenance (`in`)** :
+![alt text](<Partie 5 - 4.png>)
+
+- **Tri par nom ou par âge** :
+![alt text](<Partie 5 - 5.png>)
+
+### Tests effectués
+
+- Ajout d'étudiants valides et test d'un âge inférieur à 16 ans ou d'un matricule déjà existant.    
+- Recherche d'un matricule présent et d'un matricule absent.
+- Consultation d'un indice valide et d'un indice hors limites.
+- Vérification d'un étudiant présent et d'un étudiant absent dans `Etudiants`.
+- Tri par `"nom"`, tri par `"age"`, et saisie d'un critère non reconnu.
+    
+
+### Message de commit associé
+
+- `Partie 5 : Listes`
