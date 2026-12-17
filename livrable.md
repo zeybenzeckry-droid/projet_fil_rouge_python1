@@ -63,3 +63,26 @@
 ### Message de commit associé
 
 - `Partie 3 : Dictionnaires`
+
+## Partie 4 – [Tuples]
+
+### Ce qui a été fait
+
+- Structuration des opérations et enchaînement des étapes de la Partie 4.
+- Contrôle et validation des résultats produits par le programme.
+- Amélioration de la clarté de l'affichage lors de l'exécution.
+
+### Captures d'écran d'exécution
+
+- **Validation des résultats** :
+![alt text](<Partie 4 - 1.png>)
+![alt text](<Partie 4 - 2.png>)
+
+### Tests effectués
+
+- Test complet des étapes de cette partie avec des entrées valides.
+- Contrôle des sorties obtenues face aux résultats attendus.
+
+### Message de commit associé
+
+- `Partie 4 : Tuples`
