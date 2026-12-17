@@ -125,3 +125,29 @@
 ### Message de commit associé
 
 - `Partie 5 : Listes`
+
+## Partie 6 – [Enregistrer les notes et calculer les moyennes]
+
+### Ce qui a été fait
+
+- Mise en place des fonctionnalités prévues pour la Partie 6.
+- Gestion des conditions, contrôles de validité ou traitements associés.
+- Affichage clair des résultats à l'écran lors de l'exécution.
+    
+
+### Captures d'écran d'exécution
+
+- **Exécution normale** :
+![alt text](<Partie 6 - 1.png>)
+
+- **Cas particulier ou contrôle d'erreur** :
+![alt text](<Partie 6 - 2.png>)
+
+### Tests effectués
+
+- Vérification du fonctionnement avec des données conformes aux attentes.
+- Test d'un cas limite ou d'une entrée invalide pour vérifier le comportement du programme.
+
+### Message de commit associé
+
+- `Partie 6 : Enregistrer les notes et calculer les moyennes`
