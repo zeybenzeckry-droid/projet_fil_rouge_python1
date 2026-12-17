@@ -46,10 +46,20 @@
 ### Tests effectués
 
 - Vérification du comportement avec des données conformes.
-    
 - Test d'un cas limite ou d'une valeur inattendue pour s'assurer de la bonne réaction du programme.
-    
 
 ### Message de commit associé
 
 - `Partie 2 : Structures de contrôle `
+
+## Partie 3 – [Dictionnaires]
+
+### Ce qui a été fait
+
+- Implémentation du traitement des données demandé dans la Partie 3.
+- Prise en compte des cas limites afin d'éviter les erreurs d'exécution.
+- Vérification de la cohérence des résultats affichés.
+
+### Message de commit associé
+
+- `Partie 3 : Dictionnaires`
