@@ -124,7 +124,7 @@
 
 ### Message de commit associé
 
-- `Partie 5 : Listes`
+- `Partie 5 - Listes`
 
 ## Partie 6 – [Enregistrer les notes et calculer les moyennes]
 
@@ -151,3 +151,28 @@
 ### Message de commit associé
 
 - `Partie 6 : Enregistrer les notes et calculer les moyennes`
+
+## Partie 7 – [Générer le bulletin de notes]
+
+### Ce qui a été fait
+
+- Finalisation des opérations ou du parcours demandé dans la Partie 7.
+- Contrôle de la cohérence des résultats et des messages affichés à l'utilisateur.
+- Vérification de l'enchaînement complet sans erreur.
+
+### Captures d'écran d'exécution
+
+- **Résultat principal** :
+![alt text](<Partie 7 - 1.png>)
+
+- **Cas particulier ou contrôle d'erreur** :
+![alt text](<Partie 7 - 2.png>)
+
+### Tests effectués
+
+- Exécution avec des cas standards pour valider le résultat attendu.
+- Test sur des cas limites ou des valeurs inattendues.
+
+### Message de commit associé
+
+- `Partie 7 : Générer le bulletin de notes`
