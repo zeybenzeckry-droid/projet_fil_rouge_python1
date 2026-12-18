@@ -197,3 +197,25 @@
 ### Message de commit associé
 
 - `Partie 8 : Produire les statistiques de la classe`
+
+## Partie 9 – [Fonctions]
+
+### Ce qui a été fait
+
+- Finalisation des traitements et vérifications prévus pour la Partie 9.
+- Validation de l'exécution complète sans erreur.
+    
+
+### Captures d'écran d'exécution
+
+- **Exécution normale** :
+![alt text](<Partie 9.png>)
+
+### Tests effectués
+
+- Test sur les cas standards attendus par la consigne.
+- Contrôle sur un cas limite ou une valeur inattendue.
+
+### Message de commit associé
+
+- `Partie 9 : Fonctions`
