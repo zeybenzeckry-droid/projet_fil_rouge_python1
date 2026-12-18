@@ -176,3 +176,24 @@
 ### Message de commit associé
 
 - `Partie 7 : Générer le bulletin de notes`
+
+## Partie 8 – [Produire les statistiques de la classe]
+
+### Ce qui a été fait
+
+- Mise en place des opérations demandées pour la Partie 8.
+- Vérification des conditions d'exécution et des entrées attendues.
+- Affichage des résultats correspondants à l'écran.
+
+### Captures d'écran d'exécution
+
+- **Exécution normale** :
+![alt text](<Partie 8.png>)
+
+### Tests effectués
+
+- Exécution avec des valeurs conformes à l'énoncé.
+
+### Message de commit associé
+
+- `Partie 8 : Produire les statistiques de la classe`
