@@ -2,9 +2,9 @@
 
 ### Ce qui a été fait
 
-* Mise en place de la saisie des informations d'un étudiant (`matricule`, `nom`, `prenom`, `age`, `filiere`).
-* Vérification des règles de validation des données (notamment l'âge minimal requis et le format/unicité du matricule).
-* Affichage d'un résumé clair des informations enregistrées ou d'un message d'erreur explicite lorsque la saisie est invalide.
+* Création du dossier racine `gestion_etudiants` et du point d'entrée `main.py`.
+- Saisie des informations d'un étudiant (`matricule`, `nom`, `prénom`, `âge`, `filière`) avec conversions de types appropriées.
+- Contrôles de validité (âge $\ge$ 16 ans et unicité du matricule), message de confirmation ou d'erreur, puis affichage d'un résumé formaté.
 
 ### Captures d'écran d'exécution
 
@@ -16,8 +16,8 @@
 
 ### Tests effectués
 
-* Saisie complète d'un étudiant avec des valeurs conformes aux règles.
-* Test d'un âge inférieur au seuil autorisé ou d'une saisie non conforme pour vérifier le blocage et le message d'erreur.
+* Enregistrement d'un étudiant conforme.
+- Rejet d'un âge inférieur à 16 ans et d'un matricule déjà existant.
 
 ### Messages de commit associés
 
@@ -28,9 +28,8 @@
 
 ### Ce qui a été fait
 
-- Mise en place de la logique principale prévue pour la Partie 2.
-- Ajout des contrôles nécessaires pour gérer les entrées utilisateur ou les conditions attendues.
-- Affichage des résultats correspondants à l'exécution.
+- Mise en place du menu interactif 
+- Maintien de l'application active dans une boucle jusqu'au choix `7` (Quitter).
 
 ### Captures d'écran d'exécution
 
@@ -56,9 +55,7 @@
 
 ### Ce qui a été fait
 
-- Implémentation du traitement des données demandé dans la Partie 3.
-- Prise en compte des cas limites afin d'éviter les erreurs d'exécution.
-- Vérification de la cohérence des résultats affichés.
+- Structuration des informations de chaque étudiant dans un dictionnaire (`matricule`, `nom`, `prenom`, `age`, `filiere`).
 
 ### Message de commit associé
 
@@ -68,9 +65,9 @@
 
 ### Ce qui a été fait
 
-- Structuration des opérations et enchaînement des étapes de la Partie 4.
-- Contrôle et validation des résultats produits par le programme.
-- Amélioration de la clarté de l'affichage lors de l'exécution.
+- Création du tuple des filières existantes (`"GELO"`, `"SRT"`, `"DevWeb"`).
+- Affichage des filières et de leur nombre.
+- Contrôle d'appartenance de la filière saisie à ce tuple.
 
 ### Captures d'écran d'exécution
 
@@ -80,8 +77,7 @@
 
 ### Tests effectués
 
-- Test complet des étapes de cette partie avec des entrées valides.
-- Contrôle des sorties obtenues face aux résultats attendus.
+- Test avec une filière existante et avec une filière absente du tuple.
 
 ### Message de commit associé
 
@@ -91,12 +87,8 @@
 
 ### Ce qui a été fait
 
-- Stockage des étudiants sous forme de dictionnaires (`matricule`, `nom`, `prenom`, `age`, `filiere`) dans la liste `Etudiants`.
-- Saisie contrôlée avec vérification de l'âge ($\ge$ 16 ans) et de l'unicité du matricule, avec affichage d'un résumé après chaque ajout valide.
-- Affichage de la liste complète et du nombre total d'étudiants (`len(Etudiants)`).
-- Recherche d'un étudiant par matricule et accès direct à un élément par son indice (avec contrôle des bornes).
-- Vérification d'appartenance (`in`) à partir d'une nouvelle saisie.
-- Tri personnalisé par `nom` ou par `age` à l'aide de boucles `while` imbriquées et d'une variable d'échange `x`.
+- Stockage des étudiants dans une liste alimentée à chaque ajout.
+- Implémentation de l'ajout multiple, de l'affichage complet, du nombre total d'étudiants, de la recherche par matricule, de l'accès par indice, du test d'appartenance et du tri selon un critère choisi.
 
 ### Captures d'écran d'exécution
 
@@ -130,10 +122,8 @@
 
 ### Ce qui a été fait
 
-- Mise en place des fonctionnalités prévues pour la Partie 6.
-- Gestion des conditions, contrôles de validité ou traitements associés.
-- Affichage clair des résultats à l'écran lors de l'exécution.
-    
+- Saisie des trois notes par étudiant (`Python`, `Mathématiques`, `Anglais`) avec vérification que chaque note est comprise entre 0 et 20.
+- Stockage des notes dans un dictionnaire dédié et calcul de la moyenne de l'étudiant.
 
 ### Captures d'écran d'exécution
 
@@ -145,8 +135,7 @@
 
 ### Tests effectués
 
-- Vérification du fonctionnement avec des données conformes aux attentes.
-- Test d'un cas limite ou d'une entrée invalide pour vérifier le comportement du programme.
+- Saisie de notes valides (0 à 20) et rejet d'une note négative ou supérieure à 20.
 
 ### Message de commit associé
 
@@ -156,9 +145,7 @@
 
 ### Ce qui a été fait
 
-- Finalisation des opérations ou du parcours demandé dans la Partie 7.
-- Contrôle de la cohérence des résultats et des messages affichés à l'utilisateur.
-- Vérification de l'enchaînement complet sans erreur.
+- Recherche de l'étudiant par matricule pour afficher son bulletin formaté (`Matricule`, `Nom`, `Prénom`, tableau `Matières | Notes`, `Moyenne générale` et décision `ADMIS` / ajourné).
 
 ### Captures d'écran d'exécution
 
@@ -170,8 +157,7 @@
 
 ### Tests effectués
 
-- Exécution avec des cas standards pour valider le résultat attendu.
-- Test sur des cas limites ou des valeurs inattendues.
+- Génération du bulletin pour un matricule existant et gestion du cas matricule introuvable.
 
 ### Message de commit associé
 
@@ -181,9 +167,7 @@
 
 ### Ce qui a été fait
 
-- Mise en place des opérations demandées pour la Partie 8.
-- Vérification des conditions d'exécution et des entrées attendues.
-- Affichage des résultats correspondants à l'écran.
+- Calcul et affichage des indicateurs de classe : nombre d'étudiants, étudiants évalués, admis, ajournés, moyenne de la classe, meilleure et plus faible moyenne, ainsi que la liste des étudiants ayant une moyenne $\ge$ 15.
 
 ### Captures d'écran d'exécution
 
@@ -192,7 +176,7 @@
 
 ### Tests effectués
 
-- Exécution avec des valeurs conformes à l'énoncé.
+Exécution sur un jeu de données d'exemple incluant des étudiants évalués, admis, ajournés et >=15.
 
 ### Message de commit associé
 
@@ -202,9 +186,10 @@
 
 ### Ce qui a été fait
 
-- Finalisation des traitements et vérifications prévus pour la Partie 9.
-- Validation de l'exécution complète sans erreur.
+- Refactorisation en fonctions : `ajouter_etudiant()`, `afficher_etudiants()`, `rechercher_etudiant()`, `saisir_notes()`, `calculer_moyenne()`, `generer_bulletin()`, `statistiques_classe()` et `afficher_menu()`.
     
+- Création et test d'une fonction `lambda` pour calculer la moyenne de trois notes.
+ 
 
 ### Captures d'écran d'exécution
 
@@ -213,9 +198,37 @@
 
 ### Tests effectués
 
-- Test sur les cas standards attendus par la consigne.
-- Contrôle sur un cas limite ou une valeur inattendue.
+- Vérification du comportement de chaque fonction et validation du résultat de la `lambda`.
 
 ### Message de commit associé
 
 - `Partie 9 : Fonctions`
+
+## Partie 10 – [Modules]
+### Ce qui a été fait
+
+- Répartition du code dans cinq modules distincts pour faciliter la maintenance : `main.py`, `menu.py`, `etudiants.py`, `notes.py` et `statistiques.py`.
+- Centralisation de la boucle principale dans `main.py`.
+- Isolation de l'affichage du menu et de la saisie du choix dans `menu.py`.
+- Séparation des opérations entre `etudiants.py` (ajout, rechercher aaffichage, `notes.py` (ajout, consultation et moyenne) et `statistiques.py` .
+
+### Captures d'écran d'exécution
+
+- **Exécution du menu et d'un parcours complet** :
+![alt text](<Partie 10 - 1.png>) 
+![alt text](<Partie 10 - 2.png>) 
+![alt text](<Partie 10 - 3.png>) 
+![alt text](<Partie 10 - 4.png>) 
+![alt text](<Partie 10 - 5.png>) 
+![alt text](<Partie 10 - 6.png>) 
+![alt text](<Partie 10 - 7.png>)
+![alt text](<Partie 10 - 8.png>) 
+
+### Tests effectués
+
+- Vérification des imports entre modules sans erreur circulaire.
+- Test de chaque option du menu principal (ajout, affichage, modification, suppression, notes, statistiques et sortie).
+
+### Message de commit associé
+
+- `Partie 10 : Modules`
