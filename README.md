@@ -34,7 +34,7 @@ python main.py
 
 ### Affichage 2 - Ajout d'un étudiant
 
-![Ajout d'étudiants](ajout_etudiant_2.png) ![Ajout d'étudiants](ajout_etudiant_1.png)
+![Ajouter des étudiants](ajout_etudiant_1-1.png) ![Ajouter des étudiants](ajout_etudiant_2-1.png) 
 
 ### Affichage 3 - Affichage des étudiants
 
