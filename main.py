@@ -3,6 +3,7 @@ from etudiants import ajouter_etudiant, afficher_etudiants, rechercher_etudiant
 from notes import saisir_notes, calculer_moyenne, generer_bulletin
 from statistiques import statistiques_classe
 
+filieres = ("GELO", "SRT", "DevWeb")
 
 Etudiants = []
 while True :
@@ -10,8 +11,9 @@ while True :
     choix = int(input("Votre choix : \n"))
 
     if choix == 1 :
-        nb_etudiants = int(input("\nCombien d'étudiants voulez-vous ajouter ? \n"))
 
+        nb_etudiants = int(input("\nCombien d'étudiants voulez-vous ajouter ? \n"))
+       
         i = 0 
 
         while i < nb_etudiants:
@@ -20,15 +22,21 @@ while True :
             nom = input("Saisir le nom : \n")
             prenom = input("Saisir le prénom : \n")
             age = int(input("Saisir l'âge : \n"))
+            print("Filières disponibles :", filieres)
+            print("Nombre de filières :", len(filieres))
             filiere = input("Saisir la filière : \n")
-           
+            if filiere in filieres:
+                print("Filière valide.")
+            else:
+                print("Filière invalide.")
+                
             matricule_existe = False
             for e in Etudiants:
                 if e["matricule"] == matricule:
                     matricule_existe = True
                     break
             
-            if age >= 16 and not matricule_existe:
+            if age >= 16 and not matricule_existe and filiere in filieres:
                 etudiant = ajouter_etudiant(Etudiants, matricule, nom, prenom, age, filiere)
  
                 i = i + 1
@@ -43,7 +51,7 @@ while True :
                 print("Age :", etudiant["age"])
                 print("Filière :", etudiant["filiere"])
             else:
-                print("Enregistrement non pris en compte ! \nVérifier que l'âge est supérieur ou égal à 16 et que le matricule n'existe pas déjà")
+                print("Enregistrement non pris en compte ! \nVérifier que l'âge est supérieur ou égal à 16, que le matricule n'existe pas déjà et que la filière choisie existe")
 
     elif choix == 2 :
         print("\nListe complète des étudiants : \n")
@@ -101,9 +109,3 @@ while True :
 
     else :
         print("\n Choix incorrect ! \nVeuillez réessayer \n")
-
-
-
-   
-    
-
